@@ -36,6 +36,7 @@ import RealEstateAgents from "./Components/IndustrySection/RetailAgent/RetailAge
 import EdTechProviders from "./Components/IndustrySection/Edtech/EdtechProduct";
 import ScrollToTop from "./Components/scrolltop";
 import StartTrial from "./Components/checkout/starttrial";
+import DoctorDashboard from "./Components/IndustrySection/Medical/DoctorDashboard";
 
 /* ================= FOOTER LOGIC ================= */
 function FooterController() {
@@ -94,6 +95,7 @@ export default function App() {
           <Route path="/real-estate" element={<RealEstateAgents />} />
           <Route path="/edtech" element={<EdTechProviders />} />
           <Route path="/starttrial" element={<StartTrial/>}/>
+          <Route path="/doctordashboard" element={<DoctorDashboard/>}/>
 
           {/* 404 */}
           <Route
