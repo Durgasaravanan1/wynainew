@@ -3,7 +3,7 @@ import { Routes, Route, Navigate, Outlet } from "react-router-dom";
 import Sidebar from "./Sidebar";
 import Appointment from "./Appointment";
 import Billing from "./Billing";
-import CaptureVitals from "./CaptureVitals";
+import CaptureVitals from "./Capturevitals";
 import DoctorDashboard from "./DoctorDashboard";
 import Followups from "./Followups";
 import Patients from "./Patients";
@@ -36,6 +36,7 @@ export default function MainDoctor() {
         <Route path="patients" element={<Patients />} />
         <Route path="settings" element={<Settings />} />
         <Route path="socialmedia" element={<SocialMedia/>}/>
+         <Route path="/capture/:patientId" element={<CaptureVitals />} />
 
         {/* ✅ fallback */}
         <Route path="*" element={<Navigate to="dashboard" replace />} />
